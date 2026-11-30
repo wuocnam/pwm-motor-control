@@ -38,16 +38,9 @@ The timing capacitor charges and discharges through different diode paths, so th
 
 ## PCB Layout (2D)
 
-- [Altium PCB: PCB1.PcbDoc](pcb/PCB1.PcbDoc)
 - [Altium PCB: PCB2.PcbDoc](pcb/PCB2.PcbDoc)
 
-### Board 1
-
-| Top | Bottom |
-| --- | --- |
-| ![PCB 2D top](pcb/2d/pcb-2d-1-top.svg) | ![PCB 2D bottom](pcb/2d/pcb-2d-1-bottom.svg) |
-
-### Board 2
+### Board
 
 | Top | Bottom |
 | --- | --- |
@@ -57,13 +50,7 @@ The bottom layout is mirrored to show the board as viewed from underneath.
 
 ## PCB Render (3D)
 
-### Board 1
-
-| Top | Bottom |
-| --- | --- |
-| ![PCB 3D top](pcb/3d/pcb-3d-1-top.png) | ![PCB 3D bottom](pcb/3d/pcb-3d-1-bottom.png) |
-
-### Board 2
+### Board
 
 | Top | Bottom |
 | --- | --- |
